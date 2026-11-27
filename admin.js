@@ -15,7 +15,7 @@ function drawMatrix() {
 setInterval(drawMatrix, 33);
 
 // LOGIN
-const correctPass = "rootaccess123";
+const correctPass = "Nayeem@01849?";
 function login() {
     const pass = document.getElementById('pass').value;
     if(pass === correctPass) {
